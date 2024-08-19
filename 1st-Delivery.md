@@ -168,117 +168,313 @@ This section provides additional supporting information relevant to the Software
 
 This section describes the specific requirements for the Residential Reception Management System (RRMS). Each requirement is identified with a unique code and detailed based on the previously mentioned features. The requirements are divided into Functional Requirements (FR) and Non-Functional Requirements (NFR).
 
-## 3.1 Functional Requirements
+## Functional Requirements
 FR01: User Management
 
-Description: The system must allow for user registration and authentication (gatekeepers, residents), profile creation and management, and the registration of inhabitants in each house.
-Rationale: It is essential to identify users and manage access to the system.
-Criteria: The system must validate user identities and provide password recovery functionality.
-Dependencies: Requires a secure database to store user credentials.
-Priority: High
-Verifiability: Test account creation and authentication for different user profiles.
+- Description: The system must allow for user registration and authentication (gatekeepers, residents), profile creation and management, and the registration of inhabitants in each house.
+- Rationale: It is essential to identify users and manage access to the system.
+- Criteria: The system must validate user identities and provide password recovery functionality.
+- Dependencies: Requires a secure database to store user credentials.
+- Priority: High
+- Verifiability: Test account creation and authentication for different user profiles.
+
 FR02: Visit and Delivery Notifications
 
-Description: The system must allow residents to notify the reception about visits and deliveries, and generate QR codes for frequent visitors.
-Rationale: Facilitates the management of entries and exits in the community.
-Criteria: Notifications must appear on the gatekeeper’s control panel and allow the generation of unique QR codes.
-Dependencies: Requires integration with the gatekeeper's interface and a QR code generator.
-Priority: High
-Verifiability: Test the notification sending and QR code functionality.
+- Description: The system must allow residents to notify the reception about visits and deliveries, and generate QR codes for frequent visitors.
+- Rationale: Facilitates the management of entries and exits in the community.
+- Criteria: Notifications must appear on the gatekeeper’s control panel and allow the generation of unique QR codes.
+- Dependencies: Requires integration with the gatekeeper's interface and a QR code generator.
+- Priority: High
+- Verifiability: Test the notification sending and QR code functionality.
 
 FR03: Internal Communication
 
-Description: The system must allow the administration to send news and updates to all residents, as well as internal messaging between gatekeepers and residents.
-Rationale: Improves communication within the community.
-Criteria: Communications must be accessible to all users and allow for quick responses.
-Dependencies: Requires a messaging interface and a notification system.
-Priority: Medium
-Verifiability: Test the functionality of sending and receiving messages.
+- Description: The system must allow the administration to send news and updates to all residents, as well as internal messaging between gatekeepers and residents.
+- Rationale: Improves communication within the community.
+- Criteria: Communications must be accessible to all users and allow for quick responses.
+- Dependencies: Requires a messaging interface and a notification system.
+- Priority: Medium
+- Verifiability: Test the functionality of sending and receiving messages.
+
 FR04: Access Logging and Control
 
-Description: The system must log the entries and exits of visitors and vehicles, and maintain a database of frequent visitors.
-Rationale: Ensures proper control of people entering the community.
-Criteria: The log must include details such as entry and exit times and allow for quick queries.
-Dependencies: Requires a robust database to store the records.
-Priority: High
-Verifiability: Test access logging and database query functionality.
+- Description: The system must log the entries and exits of visitors and vehicles, and maintain a database of frequent visitors.
+- Rationale: Ensures proper control of people entering the community.
+- Criteria: The log must include details such as entry and exit times and allow for quick queries.
+- Dependencies: Requires a robust database to store the records.
+- Priority: High
+- Verifiability: Test access logging and database query functionality.
 
 FR05: Common Areas Management
 
-Description: The system must allow the reservation of common areas such as lounges, pools, and gyms, displaying a reservation calendar and availability.
-Rationale: Facilitates efficient management of shared spaces within the community.
-Criteria: Reservations must be updated in real-time and reflect correct availability.
-Dependencies: Requires a calendar and reservation module.
-Priority: Medium
-Verifiability: Test reservation functionality and calendar updates.
+- Description: The system must allow the reservation of common areas such as lounges, pools, and gyms, displaying a reservation calendar and availability.
+- Rationale: Facilitates efficient management of shared spaces within the community.
+- Criteria: Reservations must be updated in real-time and reflect correct availability.
+- Dependencies: Requires a calendar and reservation module.
+- Priority: Medium
+- Verifiability: Test reservation functionality and calendar updates.
 
 FR06: Home Delivery Announcements
 
-Description: The system must allow residents to announce incoming deliveries, notifying the reception about them.
-Rationale: Improves coordination in the reception of deliveries.
-Criteria: Delivery notifications must be clear and precise, including order details.
-Dependencies: Requires integration with the gatekeeper’s notification system.
-Priority: Medium
-Verifiability: Test the announcement of deliveries and receipt of notifications.
+- Description: The system must allow residents to announce incoming deliveries, notifying the reception about them.
+- Rationale: Improves coordination in the reception of deliveries.
+- Criteria: Delivery notifications must be clear and precise, including order details.
+- Dependencies: Requires integration with the gatekeeper’s notification system.
+- Priority: Medium
+- Verifiability: Test the announcement of deliveries and receipt of notifications.
 
-##3.2 Non-Functional Requirements
+## Non-Functional Requirements
+
 NFR01: Security
 
-Description: The system must ensure user authentication through encrypted passwords and two-factor authentication, as well as encryption of sensitive data.
-Rationale: Protects sensitive information and ensures user security.
-Criteria: All sensitive data must be encrypted, and access must be controlled by roles.
-Dependencies: Requires encryption algorithms and a secure authentication system.
-Priority: High
-Verifiability: Conduct security audits and penetration tests.
+- Description: The system must ensure user authentication through encrypted passwords and two-factor authentication, as well as encryption of sensitive -data.
+- Rationale: Protects sensitive information and ensures user security.
+- Criteria: All sensitive data must be encrypted, and access must be controlled by roles.
+- Dependencies: Requires encryption algorithms and a secure authentication system.
+- Priority: High
+- Verifiability: Conduct security audits and penetration tests.
 
 NFR02: Usability
 
-Description: The user interface must be intuitive and easy to use for people of all ages, with a responsive design for mobile devices and tablets.
-Rationale: Ensures that all users, regardless of their skill level, can use the system effectively.
-Criteria: The interface must be tested with users from different demographic groups.
-Dependencies: Requires effective UI/UX design practices.
-Priority: High
-Verifiability: Conduct usability tests and gather user feedback.
+- Description: The user interface must be intuitive and easy to use for people of all ages, with a responsive design for mobile devices and tablets.
+- Rationale: Ensures that all users, regardless of their skill level, can use the system effectively.
+- Criteria: The interface must be tested with users from different demographic groups.
+- Dependencies: Requires effective UI/UX design practices.
+- Priority: High
+- Verifiability: Conduct usability tests and gather user feedback.
+
 NFR03: Performance
 
-Description: The system must handle multiple concurrent users without performance degradation, responding to user actions within 2 seconds.
-Rationale: Ensures a smooth and efficient user experience.
-Criteria: Performance must be tested under simulated load conditions.
-Dependencies: Requires backend process optimization and database query tuning.
-Priority: High
-Verifiability: Conduct performance tests with simulated load.
+- Description: The system must handle multiple concurrent users without performance degradation, responding to user actions within 2 seconds.
+- Rationale: Ensures a smooth and efficient user experience.
+- Criteria: Performance must be tested under simulated load conditions.
+- Dependencies: Requires backend process optimization and database query tuning.
+- Priority: High
+- Verifiability: Conduct performance tests with simulated load.
 
 NFR04: Availability
 
-Description: The system must have high availability and uptime (minimum 99.9% uptime), with critical functionalities available in case of partial system failures.
-Rationale: Ensures the system is available when users need it.
-Criteria: Availability must be continuously monitored and logged.
-Dependencies: Requires a robust and redundant infrastructure.
-Priority: High
-Verifiability: Conduct failure recovery tests and continuous system monitoring.
+- Description: The system must have high availability and uptime (minimum 99.9% uptime), with critical functionalities available in case of partial system failures.
+- Rationale: Ensures the system is available when users need it.
+- Criteria: Availability must be continuously monitored and logged.
+- Dependencies: Requires a robust and redundant infrastructure.
+- Priority: High
+- Verifiability: Conduct failure recovery tests and continuous system monitoring.
+
 NFR05: Scalability
 
-Description: The system must be capable of horizontal scaling to support an increasing number of users and transactions, with a modular design that facilitates the addition of new functionalities.
-Rationale: Allows the system to grow with demand without compromising performance.
-Criteria: Scalability must be tested under simulated growth conditions.
-Dependencies: Requires a flexible and scalable software architecture.
-Priority: Medium
-Verifiability: Conduct scalability tests and evaluate the modularity of the design.
+- Description: The system must be capable of horizontal scaling to support an increasing number of users and transactions, with a modular design that facilitates the addition of new functionalities.
+- Rationale: Allows the system to grow with demand without compromising performance.
+- Criteria: Scalability must be tested under simulated growth conditions.
+- Dependencies: Requires a flexible and scalable software architecture.
+- Priority: Medium
+- Verifiability: Conduct scalability tests and evaluate the modularity of the design.
 
 NFR06: Maintainability
 
-Description: The system’s code must be well-documented to facilitate maintenance and future improvements, with monitoring and error logging for quick detection and resolution of issues.
-Rationale: Facilitates long-term system management.
-Criteria: Documentation and error logs must be regularly reviewed.
-Dependencies: Requires effective documentation and monitoring tools.
-Priority: Medium
-Verifiability: Review documentation and conduct error detection tests.
+- Description: The system’s code must be well-documented to facilitate maintenance and future improvements, with monitoring and error logging for quick - detection and resolution of issues.
+- Rationale: Facilitates long-term system management.
+- Criteria: Documentation and error logs must be regularly reviewed.
+- Dependencies: Requires effective documentation and monitoring tools.
+- Priority: Medium
+- Verifiability: Review documentation and conduct error detection tests.
 
 NFR07: Compatibility
 
-Description: The system must be compatible with major mobile operating systems (iOS and Android) and allow integration with external services such as push notifications and third-party APIs for QR generation.
-Rationale: Ensures the system works on multiple platforms and can interact with other services.
-Criteria: Compatibility must be tested on different devices and operating systems.
-Dependencies: Requires multi-platform support and well-designed APIs.
-Priority: Medium
-Verifiability: Conduct compatibility tests on multiple devices and operating systems.
+- Description: The system must be compatible with major mobile operating systems (iOS and Android) and allow integration with external services such as push notifications and third-party APIs for QR generation.
+- Rationale: Ensures the system works on multiple platforms and can interact with other services.
+- Criteria: Compatibility must be tested on different devices and operating systems.
+- Dependencies: Requires multi-platform support and well-designed APIs.
+- Priority: Medium
+- Verifiability: Conduct compatibility tests on multiple devices and operating systems.
+
+## 3.1 External Interfaces
+
+Este apartado define todas las interfaces externas del sistema, especificando los detalles de cada entrada y salida del sistema. 
+
+### 3.1.1 User Authentication Interface
+
+- Name of item: User Authentication Interface
+- Description of purpose: Permite a los usuarios registrarse e iniciar sesión en el sistema de gestión de recepción residencial (RRMS).
+- Source of input: Los usuarios (porteros, residentes).
+- Valid range, accuracy, and/or tolerance: 
+  - Contraseñas: 8-20 caracteres, incluye letras y números.
+  - Correos electrónicos: Deben ser válidos según los estándares de formato de email.
+- Units of measure: N/A
+- Timing: El sistema debe procesar la autenticación en menos de 2 segundos.
+- Relationships to other inputs/outputs*: Relacionado con el perfil de usuario y el módulo de roles y permisos.
+- Screen formats/organization: Pantalla de inicio de sesión con campos para el email y la contraseña, botón de "Iniciar sesión" y opción de "Recuperar contraseña".
+- Window formats/organization: Formato centrado, accesible desde la pantalla principal.
+- Data formats: 
+  - Email: texto alfanumérico en formato de email.
+  - Contraseña: texto alfanumérico, encriptado antes de almacenarse.
+- Command formats: Botón de "Iniciar sesión" envía la solicitud de autenticación.
+- Endmessages: 
+  - Mensaje de éxito: "Inicio de sesión exitoso."
+  - Mensaje de error: "Credenciales incorrectas, por favor intente nuevamente."
+
+### 3.1.2 Notification Interface
+
+- Name of item: Notification Interface
+- Description of purpose: Permite enviar notificaciones de visitas, entregas y mensajes internos entre residentes y porteros.
+- Source of input: Usuarios (residentes, porteros).
+- Valid range, accuracy, and/or tolerance: Mensajes de texto limitados a 250 caracteres.
+- Units of measure: N/A
+- Timing: Las notificaciones deben enviarse y recibirse en menos de 1 segundo.
+- Relationships to other inputs/outputs*: Relacionado con los módulos de visitas, entregas y mensajería interna.
+- Screen formats/organization: Interfaz de notificación con campos para seleccionar el destinatario y el mensaje, junto con un botón para enviar.
+- Window formats/organization: Pantalla de notificaciones accesible desde el menú principal.
+- Data formats: 
+  - Mensaje: texto alfanumérico.
+  - Destinatario: ID del usuario destino.
+- Command formats: Botón de "Enviar" para despachar la notificación.
+- Endmessages: 
+  - Mensaje de éxito: "Notificación enviada con éxito."
+  - Mensaje de error: "Error al enviar la notificación, por favor intente nuevamente."
+
+### 3.1.3 Access Control Interface
+
+- Name of item: Access Control Interface
+- Description of purpose*: Gestiona el registro y control de accesos de visitantes y vehículos.
+- Source of input: Porteros, sistema de escaneo de códigos QR.
+- Valid range, accuracy, and/or tolerance: 
+  - Códigos QR: válidos durante 24 horas.
+  - Registros de acceso: almacenados hasta por 30 días.
+- Units of measure: N/A
+- Timing: El registro debe realizarse en menos de 2 segundos.
+- Relationships to other inputs/outputs: Interrelacionado con la base de datos de visitantes frecuentes y el módulo de notificación.
+- Screen formats/organization: Pantalla de registro de accesos con campos para introducir los datos del visitante o escanear un código QR.
+- Window formats/organization: Interfaz accesible desde el panel principal del portero.
+- Data formats: 
+  - Códigos QR: cadena de caracteres alfanuméricos.
+  - Datos del visitante: nombre, identificación, vehículo.
+- Command formats: Botón de "Registrar" para registrar la entrada o salida.
+- Endmessages: 
+  - Mensaje de éxito: "Acceso registrado con éxito."
+  - Mensaje de error: "Error al registrar el acceso, por favor intente nuevamente."
+
+### 3.1.4. Common Areas Reservation Interface
+
+- Name of item: Common Areas Reservation Interface
+- Description of purpose: Permite a los residentes reservar áreas comunes como salones, piscinas y gimnasios.
+- Source of input: Residentes.
+- Valid range, accuracy, and/or tolerance: 
+  - Fechas de reserva: hasta 30 días en el futuro.
+  - Duración máxima de la reserva: 4 horas.
+- Units of measure: Horas, minutos.
+- Timing: La reserva debe confirmarse en menos de 2 segundos.
+- Relationships to other inputs/outputs: Relacionado con el calendario de reservas y notificaciones.
+- Screen formats/organization: Pantalla de reservas con un calendario interactivo y opciones para seleccionar la fecha y hora de la reserva.
+- Window formats/organization: Calendario de reservas accesible desde el menú principal del residente.
+- Data formats: 
+  - Fecha: formato de fecha (DD/MM/AAAA).
+  - Hora: formato de 24 horas (HH:MM).
+- Command formats: Botón de "Reservar" para confirmar la reserva.
+- Endmessages: 
+  - Mensaje de éxito: "Reserva realizada con éxito."
+  - Mensaje de error: "Error al realizar la reserva, por favor intente nuevamente."
+
+Este apartado define las interfaces externas necesarias para que el sistema cumpla con sus funciones de manera efectiva, asegurando una interacción clara y precisa con el usuario final y otros sistemas relacionados.
+
+## 3.2. Functions
+
+The following details the functional requirements for the residential reception management system (RRMS). These requirements define the fundamental actions that the software must perform to accept, process inputs, and generate outputs.
+
+### User Management
+1. FR01 - User Registration: The system will allow the registration of new users (gatekeepers, residents) by entering personal information and access credentials.
+2. FR02 - User Authentication: The system will verify users' credentials during login and grant them access to their profiles if authentication is successful.
+3. FR03 - Profile Management: Users will be able to update and manage their profile information, such as name, address, and phone number.
+4. FR04 - Household Registration: Residents will be able to register other people living in their household, assigning specific roles and permissions.
+Visit and Delivery Notification
+5. FR05 - Visit Notification: Residents will be able to notify the gatekeeper in advance of an incoming visitor, specifying details such as the visitor's name, arrival time, and type of vehicle.
+6. FR06 - Delivery Notification: Residents will be able to announce incoming deliveries, allowing the gatekeeper to receive information about the package and the estimated delivery time.
+7. FR07 - QR Code Generation: The system will allow residents to generate QR codes for frequent visitors, which can be scanned by the gatekeeper to authorize access.
+8. FR08 - QR Code Scanning: The gatekeeper will be able to scan the generated QR codes for frequent visitors and verify their validity before granting access.
+
+### Internal Communication
+
+9. FR09 - News Broadcasting: The administration will be able to send news and updates to all residents through the system, ensuring that information is distributed uniformly.
+10. FR10 - Internal Messaging System: The system will include an internal messaging module that allows gatekeepers and residents to communicate directly within the application.
+
+### Access Logging and Control
+
+11. FR11 - Access Logging: The system will log all entries and exits of visitors and vehicles in the database, including the entry time, exit time, and the responsible person.
+12. FR12 - Frequent Visitor Database: The system will maintain a database of frequent visitors, including their access permissions and personal details, to streamline the entry process.
+13. FR13 - Vehicle Control: The system will allow the logging and control of vehicles entering and exiting the premises, associating them with visitors or residents.
+
+### Common Areas Management
+
+14. FR14 - Common Areas Reservation: Residents will be able to reserve common areas such as lounges, pools, and gyms through the system, selecting the date and time of use.
+15. FR15 - Reservation Calendar View: The system will display an interactive calendar where residents can view the availability of common areas and existing reservations.
+16. FR16 - Reservation Confirmation: The system will send a confirmation notification once a common area reservation has been successfully made.
+Home Delivery Announcements
+17. FR17 - Home Delivery Announcement: Residents will be able to announce the arrival of a home delivery by specifying order details, such as the provider's name and estimated arrival time.
+18 FR18 - Notification to Gatekeeper about Home Deliveries: Once a home delivery has been announced, the gatekeeper will receive a notification with the order details to be prepared to receive it.
+
+### Security and Control
+
+19. FR19 - Role-Based Access Control: The system will implement role-based access control, where different users (gatekeepers, residents, administration) will have access to different modules and functionalities according to their role.
+20. FR20 - Encryption of Sensitive Data: The system will encrypt sensitive data such as passwords and access logs to protect user privacy.
+These functional requirements are essential to ensure that the system meets its objectives and offers a secure, efficient, and user-friendly experience.
+
+## 3.3. Usability Requirements
+The following outlines the usability requirements for the Residential Reception Management System (RRMS). These requirements focus on user effectiveness, efficiency, and satisfaction in specific usage contexts.
+
+### UR01 - Intuitive Interface:
+
+- Description: The user interface must be intuitive, allowing users to perform common tasks without the need for additional training or guidance.
+- Measurement Criterion: At least 95% of users should be able to complete basic tasks, such as sending a visit notification or reserving a common area, without requiring external help.
+
+### UR02 - Response Time:
+
+- Description: User actions, such as sending notifications or reserving common areas, should be completed with visible feedback in less than 2 seconds.
+- Measurement Criterion: The average response time of the system for most operations should not exceed 2 seconds in 99% of cases.
+
+### UR03 - Responsive Design:
+
+- Description: The system must be fully functional and easy to use on mobile devices, tablets, and desktop computers, adapting the interface to different screen sizes.
+- Measurement Criterion: 100% of the main functions must be accessible and usable without issues on all supported devices (iOS, Android, modern web browsers).
+
+### UR04 - Accessibility:
+
+- Description: The application must comply with accessibility standards, ensuring that people with disabilities can use the system without difficulty.
+- Measurement Criterion: The system must meet at least the AA level of WCAG 2.1 accessibility guidelines, facilitating its use for individuals with visual, auditory, or motor impairments.
+
+### UR05 - User Satisfaction:
+
+- Description: Users should feel satisfied with the overall experience of using the system, including ease of use, efficiency in task completion, and design aesthetics.
+- Measurement Criterion: At least 90% of users should rate their experience with the system as satisfactory or very satisfactory in usability surveys conducted post-launch.
+
+These usability requirements will ensure that the system is not only functional but also easy and enjoyable to use, which is crucial for the successful adoption of the application by gatekeepers and residents.
+
+## 3.4. Performance Requirements
+The performance requirements define how well the Residential Reception Management System (RRMS) functions under various conditions. These quantitative requirements are essential for ensuring the system operates efficiently and meets user expectations. The performance requirements address both static and dynamic aspects of the system’s operation, and are verifiable individually.
+
+### Static Numerical Requirements
+#### PR01 - Number of Supported Terminals:
+
+- Description: The system must support multiple terminals, including those used by gatekeepers, residents, and administrative staff.
+- Requirement: The system must support at least 100 terminals concurrently, ensuring seamless interaction across different devices without degradation in performance.
+
+#### PR02 - Simultaneous User Support:
+
+- Description: The system should be able to handle multiple users accessing it at the same time.
+- Requirement: The system must support at least 500 simultaneous users without experiencing slowdowns or interruptions, ensuring that residents and staff can access the system during peak times.
+
+#### PR03 - Data Handling Capacity:
+
+- Description: The system must efficiently handle and store information related to user profiles, visitor logs, notifications, and common area reservations.
+- Requirement: The system must be capable of processing and storing at least 1TB of data, including text, images, and transactional records, while maintaining performance.
+
+### Dynamic Numerical Requirements
+#### PR04 - Transaction Processing Time:
+
+- Description: The system must process user transactions, such as booking common areas or logging visitor information, within an acceptable timeframe to ensure a smooth user experience.
+- Requirement: The system must process and complete 95% of transactions, such as visitor registrations or QR code verifications, within 1 second during normal conditions and within 2 seconds during peak usage periods.
+
+#### PR05 - Notification Delivery Time:
+
+- Description: Notifications sent through the system, including visit announcements and internal messages, must be delivered promptly to ensure timely communication.
+- Requirement: The system must deliver 99% of notifications within 1 second under normal conditions and within 2 seconds during peak usage periods.
+
+These performance requirements are designed to ensure that the RRMS operates reliably and efficiently, meeting the needs of residents, gatekeepers, and administrative staff under a variety of conditions.
