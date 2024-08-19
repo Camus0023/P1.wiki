@@ -478,3 +478,66 @@ The performance requirements define how well the Residential Reception Managemen
 - Requirement: The system must deliver 99% of notifications within 1 second under normal conditions and within 2 seconds during peak usage periods.
 
 These performance requirements are designed to ensure that the RRMS operates reliably and efficiently, meeting the needs of residents, gatekeepers, and administrative staff under a variety of conditions.
+
+## 3.5. Logical Database Requirements
+
+The following are the logical database requirements for the Residential Reception Management System (RRMS). These requirements ensure that the system efficiently manages, stores, and retrieves data necessary for its operation, while maintaining data integrity and security.
+
+#### LDR01 - Types of Information Used by Various Functions
+- Description: The database must store various types of information required by the system’s functions, including user profiles, visitor logs, notifications, and reservations.
+- Requirement: The database must support different data types, such as text, dates, times, binary data (e.g., images), and encrypted strings for sensitive information like passwords.
+
+#### LDR02 - Frequency of Use
+- Description: The database will be frequently accessed for reading and writing data, particularly during peak usage times when residents and gatekeepers are actively using the system.
+- Requirement: The database must handle at least 10,000 read/write operations per minute during peak times without performance degradation.
+
+#### LDR03 - Accessing Capabilities
+- Description: Different users (residents, gatekeepers, administrators) must have varying levels of access to the database depending on their roles.
+- Requirement: The database must implement role-based access control (RBAC) to ensure that users can only access the data necessary for their roles. For example, gatekeepers can access visitor logs but not resident personal information.
+
+#### LDR04 - Data Entities and Their Relationships
+- Description: The database must organize data into logical entities with defined relationships to ensure data consistency and to support complex queries.
+- Requirement: The database must include entities such as Users, Visitors, Notifications, Reservations, and Vehicles. These entities should have well-defined relationships, such as one-to-many (e.g., one user can have many reservations) and many-to-many (e.g., visitors can be linked to multiple visits).
+
+#### LDR05 - Integrity Constraints
+- Description: To maintain data integrity, the database must enforce constraints that prevent invalid or inconsistent data entries.
+- Requirement: The database must enforce primary keys for each entity, foreign key constraints to maintain relationships between entities, unique constraints for fields like email addresses, and validation rules (e.g., valid date ranges for reservations).
+
+#### LDR06 - Data Retention Requirements
+- Description: The database must retain data for a specified period to comply with legal requirements and to ensure the system’s historical data is available when needed.
+- Requirement: Visitor logs and access records must be retained for a minimum of 12 months, while personal data (e.g., resident profiles) should be retained for the duration of the resident's stay plus an additional 6 months. After these periods, data should be archived or securely deleted.
+
+These logical database requirements ensure that the RRMS manages data effectively, supports the system’s functional needs, and maintains data integrity and security across all operations.
+
+## 3.6. Design Constraints
+
+Design constraints are limitations imposed on the design of the Residential Reception Management System (RRMS) due to external factors, standards, regulations, or project-specific requirements. These constraints must be adhered to during the development and implementation of the system.
+
+### DC01 - Compliance with Data Protection Regulations
+- Description: The system must comply with applicable data protection laws and regulations, such as the General Data Protection Regulation (GDPR) or local privacy laws.
+- Constraint: All personal data (e.g., resident information, visitor logs) must be stored, processed, and transmitted in accordance with GDPR principles, including data minimization, purpose limitation, and ensuring the rights of individuals to access, rectify, and delete their data.
+
+### DC02 - Use of Cloud-Based Solutions
+- Description: Due to the project's scope and the need for scalability, the system must be deployed on a cloud-based infrastructure.
+- Constraint: The system must be designed to run on a cloud platform such as AWS, Azure, or Google Cloud, leveraging cloud-native technologies like microservices, containerization (e.g., Docker), and serverless computing where applicable.
+
+### DC03 - Web Accessibility
+- Description: The system must be accessible from web browsers, supporting a wide range of devices and operating systems.
+- Constraint: The design must ensure that the user interface is responsive and optimized for various screen sizes, ensuring full functionality on  web platforms (Chrome, Safari, Firefox).
+
+### DC04 - Performance Under High Load Conditions
+- Description: The system must perform efficiently under high-load conditions, particularly during peak usage times when many users are accessing the system simultaneously.
+- Constraint: The system architecture must include load balancing, caching, and database optimization techniques to handle up to 1,000 concurrent users without performance degradation.
+
+### DC05 - Legacy System Compatibility
+- Description: The residential complexes may have existing legacy systems for managing visitor logs and resident information.
+- Constraint: The design must include data migration tools and APIs to enable the smooth transfer of data from these legacy systems into the new RRMS without data loss or corruption.
+
+These design constraints define the boundaries within which the RRMS must be developed, ensuring that the system meets regulatory requirements, integrates with existing infrastructure, and provides a scalable, accessible, and user-friendly solution for managing residential receptions.
+
+## 4. Video
+[link](https://eafit-my.sharepoint.com/:v:/r/personal/asjimenezm_eafit_edu_co/Documents/Escritorio/Sebastian/EAFIT/Semestre%206/P1/Mockups/Pitch_Entrega1.mkv?csf=1&web=1&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=vu4MX6)
+
+## 5. Proyect Management
+
+### In process
