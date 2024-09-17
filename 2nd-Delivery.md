@@ -83,6 +83,10 @@ This ER diagram provides a clear visual representation of how each entity intera
 
 ![image](https://github.com/user-attachments/assets/45853af8-c1e5-499a-b968-03ca54c1b001)
 
-## 3. Video
+## 3. Repository
+
+## 4. Video
 
 [link](https://youtu.be/EmDwqoomyzA)
+
+## 5. Project management
