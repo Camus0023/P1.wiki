@@ -85,8 +85,49 @@ This ER diagram provides a clear visual representation of how each entity intera
 
 ## 3. Repository
 
+**README** located [here](https://github.com/Camus0023/P1/blob/RamaAnderson/README.md)
+
+**requierements.txt** located [here](https://github.com/Camus0023/P1/blob/main/requirements.txt)
+
 ## 4. Video
 
 [link](https://youtu.be/EmDwqoomyzA)
 
 ## 5. Project management
+
+### **Juan:**
+
+**What did you do last week?**
+
+Worked on backend code for user and doorman login, and also the diagrams.
+
+**What are you going to do this week?**
+
+Focus on starting the resident/user features
+
+**Any obstacles?**
+
+Troubleshooting some bugs in the registration system and time management.
+
+### **Anderson:**
+
+- **What did you do last week?**
+
+Worked on backend code for user and doorman login, and also the diagrams.
+
+- **What are you going to do this week?**
+
+Improve UI components and assist in user features.
+    
+- **Any obstacles?**
+
+Time constraints due to other academic commitments.
+
+
+### **Sprint Retrospective**
+
+- **Continue:** Close collaboration on tasks, ensuring good progress.
+
+- **Start:** Implementing more frequent code reviews to avoid last-minute issues.
+
+- **Stop:** Delaying integration of features until the end of the sprint.
