@@ -70,9 +70,79 @@ This ER diagram provides a clear visual representation of how each entity intera
 
 
 # 2. Corporate Image
+![UnitEase](https://github.com/user-attachments/assets/53528dab-4cf8-4cb2-a61d-8ecf08b91cc9)
+
+This is the first prototype logo
+
+## Slogan
+"Smart Access, Simplified"
+
 
 # 3. Repository
 
 # 4. Format for Acceptance and Usability Testing
+
+##  Hypotheses, Tasks, and Questions
+
+Hypothesis #1
+
+The user schedules a visit or order effectively and efficiently.
+
+Pre-Questions:
+
+What is the current process for scheduling a visit or placing an order in the residential unit?
+If there were a web application to manage visits and orders, what information do you think would be required to complete the process?
+
+Task #1: A resident wants to allow a visitor to enter by sending a QR access code. The visit is scheduled for April 29, from 7:00 am to 5:30 pm. Please schedule the visit using this information in the application.
+
+Post-Questions:
+
+Are you sure the information entered to allow the visitor's access is correct?
+Did the application allow you to verify if the visitor has authorized access?
+
+Evaluation Criteria:
+
+3 out of 5 users complete the task correctly.
+3 out of 5 users finish the task within a time range of 30 to 50 seconds.
+
+Hypothesis #2
+
+The user generates a report on visits and orders effectively and efficiently.
+
+Pre-Questions:
+
+How do you currently keep a record of visits and orders made in the residential unit?
+How do you think this process could be improved?
+What information would you consider essential to include in a report of visits and orders?
+
+Task #2: The administrator wants to generate a report of all visits and orders that occurred in the residential unit between April 20 and April 25, 2024. Please generate the report and take a moment to review it.
+
+Post-Questions:
+
+Which resident had the highest number of authorized visits?
+How many visits and orders were registered in total during the period?
+
+Evaluation Criteria:
+
+3 out of 5 users complete the task correctly.
+3 out of 5 users complete the task in less than 60 seconds.
+
+Hypothesis #3
+
+When interacting with the interface, users clearly identify the elements to schedule a visit, generate a QR code, and view the pending visits and orders report.
+
+Evaluation Criteria:
+
+- The primary elements were among the first five items seen on the screen by 3 out of 5 users.
+
+Hypothesis #4
+
+Users interact with the application free from discomfort and perceive the user experience positively.
+
+Evaluation Criteria:
+
+The score obtained using the System Usability Scale (SUS) should be 68% satisfaction or higher.
+
+
 
 # 5. Project Management
