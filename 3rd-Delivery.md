@@ -81,8 +81,11 @@ This is the first prototype logo
 # 3. Repository
 
 # 4. Format for Acceptance and Usability Testing
+## 4.1 Methodology
 
-##  Hypotheses, Tasks, and Questions
+To conduct this usability test, three or four users will be invited to participate at a classroom of EAFIT. They will be introduced to the web application designed for scheduling visits and orders within a residential unit. Each user will be assigned specific tasks corresponding to the hypotheses outlined.
+
+##  4.2 Hypotheses, Tasks, and Questions
 
 Hypothesis #1
 
@@ -143,6 +146,27 @@ Evaluation Criteria:
 
 The score obtained using the System Usability Scale (SUS) should be 68% satisfaction or higher.
 
+## 4.3 Test Logistics
 
+Location: The study will take place at a classroom of Universidad EAFIT, located in Block 35, Room 401.
+
+Date: Thursday, November 7 or 14, 2024.
+
+Time: Test preparation will begin at 8:30 am, followed by the execution of the test with users at 9:00 am.
+
+Personnel:
+
+    1 person in charge of the Marketing Laboratory, responsible for operating the eye tracker and recording the videos.
+    2 moderators who will lead the test and take notes during its development.
+    5 end users who will participate in the test.
+
+Equipment:
+
+    Fixed eye tracker.
+    2 computers.
+
+Test:
+
+    Web application for promotions for Casa Ferretera.
 
 # 5. Project Management
