@@ -77,28 +77,58 @@ This is the first prototype logo
 ## Slogan
 "Smart Access, Simplified"
 
+## Elements of the brand interface
+![imagen](https://github.com/user-attachments/assets/460984b8-3154-482d-bef2-96af459a7ffc)
+
+**Background Colors:**
+Header Background: Greenish-grey (#708070 approx.) for the navigation bar with options ("Inicio", "Pendientes", "Historial", and "Perfil").
+Main Background: Light grey (#F0F4F7 approx.), providing a soft contrast to the content area.
+
+Font Style and Size:
+Font Family: Likely a sans-serif font, such as Arial, Helvetica, or a web-safe equivalent, which provides a clean and professional appearance.
+Font Size:
+- Section Header ("Editar Usuario"): Approximately 24px, bold to highlight the section title.
+- Field Labels ("Nombre", "Apellido", etc.): Around 16px, regular weight, keeping it readable yet not too prominent.
+- Input Text: Approximately 16px, standard weight for a clear display in form fields.
+
+Button:
+- Color: Green (#4A7C59 approx.) for the "Guardar Cambios" button, aligning with the header and providing a clear call-to-action.
+- Font Color in Button: White (#FFFFFF) for contrast, ensuring the text is legible.
+- Size: Likely around 16px for the text within the button.
+
+Other Styling Elements:
+- Borders: The input fields have thin, subtle borders (possibly 1px in grey tones).
+- Dropdowns: Consistent styling with input fields, likely same font size and border style.
+
+These design choices create a clean, minimalistic interface that promotes ease of use and readability
+
 
 # 3. Repository
 
 # 4. Format for Acceptance and Usability Testing
-## 4.1 Methodology
+
+## 4.1 Main objective of the test 
+
+Evaluate the usability of the web application UnitEase, for scheduling visits and deliveries, to ensure an effective, efficient and satisfactory experience for end users.
+
+## 4.2 Methodology
 
 To conduct this usability test, three or four users will be invited to participate at a classroom of EAFIT. They will be introduced to the web application designed for scheduling visits and orders within a residential unit. Each user will be assigned specific tasks corresponding to the hypotheses outlined.
 
-##  4.2 Hypotheses, Tasks, and Questions
+## 4.3 Hypotheses, Tasks, and Questions
 
-Hypothesis #1
+**Hypothesis #1**
 
 The user schedules a visit or order effectively and efficiently.
 
-Pre-Questions:
+**Pre-Questions:**
 
 What is the current process for scheduling a visit or placing an order in the residential unit?
 If there were a web application to manage visits and orders, what information do you think would be required to complete the process?
 
-Task #1: A resident wants to allow a visitor to enter by sending a QR access code. The visit is scheduled for April 29, from 7:00 am to 5:30 pm. Please schedule the visit using this information in the application.
+**Task #1:** A resident wants to allow a visitor to enter by sending a QR access code. The visit is scheduled for April 29, from 7:00 am to 5:30 pm. Please schedule the visit using this information in the application.
 
-Post-Questions:
+**Post-Questions:**
 
 Are you sure the information entered to allow the visitor's access is correct?
 Did the application allow you to verify if the visitor has authorized access?
@@ -108,65 +138,68 @@ Evaluation Criteria:
 3 out of 5 users complete the task correctly.
 3 out of 5 users finish the task within a time range of 30 to 50 seconds.
 
-Hypothesis #2
+**Hypothesis #2**
 
 The user generates a report on visits and orders effectively and efficiently.
 
-Pre-Questions:
+**Pre-Questions:**
 
 How do you currently keep a record of visits and orders made in the residential unit?
 How do you think this process could be improved?
 What information would you consider essential to include in a report of visits and orders?
 
-Task #2: The administrator wants to generate a report of all visits and orders that occurred in the residential unit between April 20 and April 25, 2024. Please generate the report and take a moment to review it.
+**Task #2:** The administrator wants to generate a report of all visits and orders that occurred in the residential unit between April 20 and April 25, 2024. Please generate the report and take a moment to review it.
 
-Post-Questions:
+**Post-Questions:**
 
 Which resident had the highest number of authorized visits?
 How many visits and orders were registered in total during the period?
 
-Evaluation Criteria:
+**Evaluation Criteria:**
 
 3 out of 5 users complete the task correctly.
 3 out of 5 users complete the task in less than 60 seconds.
 
-Hypothesis #3
+**Hypothesis #3**
 
 When interacting with the interface, users clearly identify the elements to schedule a visit, generate a QR code, and view the pending visits and orders report.
 
-Evaluation Criteria:
+**Evaluation Criteria:**
 
 - The primary elements were among the first five items seen on the screen by 3 out of 5 users.
 
-Hypothesis #4
+**Hypothesis #4**
 
 Users interact with the application free from discomfort and perceive the user experience positively.
 
-Evaluation Criteria:
+**Evaluation Criteria:**
 
 The score obtained using the System Usability Scale (SUS) should be 68% satisfaction or higher.
 
-## 4.3 Test Logistics
+## **4.4 Test Logistics**
 
-Location: The study will take place at a classroom of Universidad EAFIT, located in Block 35, Room 401.
+**Location:** The study will take place at a classroom of Universidad EAFIT, located in Block 35, Room 401.
 
-Date: Thursday, November 7 or 14, 2024.
+**Date:** Thursday, November 7 or 14, 2024.
 
-Time: Test preparation will begin at 8:30 am, followed by the execution of the test with users at 9:00 am.
+**Time:** Test preparation will begin at 8:30 am, followed by the execution of the test with users at 9:00 am.
 
-Personnel:
+**Personnel:**
 
-    1 person in charge of the Marketing Laboratory, responsible for operating the eye tracker and recording the videos.
-    2 moderators who will lead the test and take notes during its development.
-    5 end users who will participate in the test.
+2 person in charge of the test, responsible for guiding the user
 
-Equipment:
+5 end users who will participate in the test.
 
-    Fixed eye tracker.
-    2 computers.
+**Equipment:**
 
-Test:
+1 computer.
 
-    Web application for promotions for Casa Ferretera.
+**Test:**
+
+Web application Unitease
+
+## 4.5 Sample Group
+
+Eafit students
 
 # 5. Project Management
