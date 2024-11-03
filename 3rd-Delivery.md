@@ -105,6 +105,8 @@ These design choices create a clean, minimalistic interface that promotes ease o
 
 # 3. Repository
 
+Link to main page [here](https://github.com/Camus0023/P1)
+
 # 4. Format for Acceptance and Usability Testing
 
 ## 4.1 Main objective of the test 
@@ -115,7 +117,33 @@ Evaluate the usability of the web application UnitEase, for scheduling visits an
 
 To conduct this usability test, three or four users will be invited to participate at a classroom of EAFIT. They will be introduced to the web application designed for scheduling visits and orders within a residential unit. Each user will be assigned specific tasks corresponding to the hypotheses outlined.
 
-## 4.3 Hypotheses, Tasks, and Questions
+## **4.3 Test Logistics**
+
+**Location:** The study will take place at a classroom of Universidad EAFIT, located in Block 35, Room 401.
+
+**Date:** Thursday, November 7 or 14, 2024.
+
+**Time:** Test preparation will begin at 8:30 am, followed by the execution of the test with users at 9:00 am.
+
+**Personnel:**
+
+2 person in charge of the test, responsible for guiding the user
+
+5 end users who will participate in the test.
+
+**Equipment:**
+
+1 computer.
+
+**Test:**
+
+Web application Unitease
+
+## 4.4 Sample Group
+
+Eafit students
+
+## 4.5 Hypotheses, Tasks, and Questions
 
 **Hypothesis #1**
 
@@ -176,30 +204,20 @@ Users interact with the application free from discomfort and perceive the user e
 
 The score obtained using the System Usability Scale (SUS) should be 68% satisfaction or higher.
 
-## **4.4 Test Logistics**
-
-**Location:** The study will take place at a classroom of Universidad EAFIT, located in Block 35, Room 401.
-
-**Date:** Thursday, November 7 or 14, 2024.
-
-**Time:** Test preparation will begin at 8:30 am, followed by the execution of the test with users at 9:00 am.
-
-**Personnel:**
-
-2 person in charge of the test, responsible for guiding the user
-
-5 end users who will participate in the test.
-
-**Equipment:**
-
-1 computer.
-
-**Test:**
-
-Web application Unitease
-
-## 4.5 Sample Group
-
-Eafit students
-
 # 5. Project Management
+
+**Juan Pablo Mejia**
+
+What did i do last week?
+
+What are you going to do this week?
+
+Are there any obstacles in the way?)
+
+**Anderson Jimenez**
+
+What did i do last week?
+
+What are you going to do this week?
+
+Are there any obstacles in the way?)
