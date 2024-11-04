@@ -223,14 +223,16 @@ This week, I plan to focus on refining the usability of these implemented featur
 
 Are there any obstacles in the way?)
 
-Currently, the primary obstacle is ensuring compatibility across devices and browsers. Testing will be essential to confirm consistent functionality and performance
+No, testing will be essential to confirm consistent functionality and performance
 
 **Anderson Jimenez**
 
 What did i do last week?
 
 I developed the feature that allows the doorman to register entries and exits of visitors, providing an essential tracking mechanism for the residential unit.
+
 Collaborated with Juan Pablo on initial testing of QR code generation and notification features to validate their functionality.
+
 Coordinated logistics for the usability test, including reserving the testing space and preparing necessary equipment.
 
 What are you going to do this week?
