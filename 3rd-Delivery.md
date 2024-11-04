@@ -209,15 +209,34 @@ The score obtained using the System Usability Scale (SUS) should be 68% satisfac
 **Juan Pablo Mejia**
 
 What did i do last week?
+Last week, I completed the following requirements for the UnitEase web application:
+
+Implemented the QR code generation feature for frequent visitors, enabling residents to provide quick access to their guests.
+
+Developed the notification feature, allowing residents to notify the doorman about upcoming visits.
+    
+Created the registration functionality for new residents to sign up and use the application efficiently.
 
 What are you going to do this week?
 
+This week, I plan to focus on refining the usability of these implemented features, ensuring a smooth experience for residents and doormen. Additionally, I will collaborate with Anderson to test and gather feedback on these functionalities as part of the upcoming usability testing session.
+
 Are there any obstacles in the way?)
+
+Currently, the primary obstacle is ensuring compatibility across devices and browsers. Testing will be essential to confirm consistent functionality and performance
 
 **Anderson Jimenez**
 
 What did i do last week?
 
+I developed the feature that allows the doorman to register entries and exits of visitors, providing an essential tracking mechanism for the residential unit.
+Collaborated with Juan Pablo on initial testing of QR code generation and notification features to validate their functionality.
+Coordinated logistics for the usability test, including reserving the testing space and preparing necessary equipment.
+
 What are you going to do this week?
 
+This week, I will continue working on refining the entry and exit registration feature, ensuring that data accuracy is maintained. Additionally, I will assist Juan Pablo in preparing the web application for usability testing, setting up pre- and post-test questionnaires, and organizing evaluation metrics.
+
 Are there any obstacles in the way?)
+
+One potential obstacle is the complexity of integrating QR code scanning with the doorman’s entry records. We may need to investigate alternative libraries or code modifications to streamline this interaction.
